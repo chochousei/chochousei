@@ -1,5 +1,7 @@
 /**
  * ちょちょうせい（1ファイル版）
+ * このファイルの正本は GitHub chochousei/chochousei の gas/chochousei_onefile.gs です。
+ * doPost と API_FUNCS_ を消すと参加者ページが動かなくなります。
  * このファイルの中身を Apps Script エディタの「コード.gs」にまるごと貼り付けるだけで動きます。
  * 画面（HTML）もこのファイル末尾の FILES_ に入っています。
  */
